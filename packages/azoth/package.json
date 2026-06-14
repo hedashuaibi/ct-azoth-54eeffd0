@@ -1,0 +1,41 @@
+{
+    "name": "azoth",
+    "version": "1.4.5",
+    "description": "Azoth JSX hypermedia",
+    "author": "Marty Nelson",
+    "license": "MIT",
+    "keywords": [
+        "azoth",
+        "azoth-jsx",
+        "azothjsx",
+        "azoth jsx",
+        "javascript framework",
+        "javascript library",
+        "js library",
+        "js framework",
+        "ui library",
+        "ui framework",
+        "hypermedia"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/azothjs/azoth.git",
+        "directory": "packages/azoth"
+    },
+    "type": "module",
+    "files": [
+        "**/*.js"
+    ],
+    "exports": {
+        "./runtime": "./runtime.js",
+        "./maya": "./maya.js",
+        "./maya/channels": "./maya/channels.js",
+        "./chronos/generators": "./chronos/generators.js",
+        "./vite-plugin": "./vite-plugin.js"
+    },
+    "dependencies": {
+        "@azothjs/chronos": "workspace:*",
+        "@azothjs/maya": "workspace:*",
+        "@azothjs/vite-plugin": "workspace:*"
+    }
+}

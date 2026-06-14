@@ -1,0 +1,46 @@
+{
+    "name": "vite-test",
+    "description": "test project for azoth vite plugins",
+    "author": "martypdx",
+    "license": "MIT",
+    "keywords": [
+        "vite-plugin",
+        "vite plugin",
+        "vite",
+        "azoth",
+        "azoth plugins"
+    ],
+    "engines": {
+        "node": "^18.0.0 || >=20"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/azothjs/azoth.git",
+        "directory": "packages/vite-plugin"
+    },
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "test": "vite build && vitest -w false ",
+        "start": "vite",
+        "test:update": "rm -rf ./expected-out && cp -R ./out ./expected-out"
+    },
+    "files": [
+        "index.js",
+        "dist"
+    ],
+    "exports": {
+        ".": {
+            "import": {
+                "default": "./index.js"
+            }
+        }
+    },
+    "devDependencies": {
+        "vite": "^5.2.7",
+        "vitest": "^1.4.0"
+    },
+    "dependencies": {
+        "azoth": "workspace:*"
+    }
+}

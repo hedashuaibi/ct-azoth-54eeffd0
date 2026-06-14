@@ -1,0 +1,63 @@
+{
+    "cSpell.words": [
+        "aetheria",
+        "agation",
+        "astring",
+        "autohid",
+        "azothjs",
+        "azothjsx",
+        "backquote",
+        "befcf",
+        "Caterator",
+        "chronos",
+        "dbaeumer",
+        "disp",
+        "donot",
+        "espree",
+        "IIFE",
+        "inlines",
+        "jsonic",
+        "martypdx",
+        "nsbsp",
+        "onattribute",
+        "onclosetag",
+        "oncomment",
+        "oninit",
+        "onopentag",
+        "onopentagname",
+        "ontext",
+        "pluginutils",
+        "pokedex",
+        "quasis",
+        "repete",
+        "slotable",
+        "slottable",
+        "stimpy",
+        "templating",
+        "templatize",
+        "tfaf",
+        "tmpl",
+        "vitepress"
+    ],
+    "eslint.experimental.useFlatConfig": true,
+    "eslint.format.enable": true,
+    "eslint.enable": true,
+    "eslint.workingDirectories": [
+        {
+            "pattern": "./packages/*/"
+        },
+        "./sandbox"
+    ],
+    "typescript.format.indentSwitchCase": false,
+    "vitest.showFailMessages": true,
+    "vitest.watchOnStartup": true,
+    "vitest.commandLine": "npx vitest --dom --",
+    "search.exclude": {
+        "**/pnpm-lock.yaml": true
+    },
+    "npm.packageManager": "pnpm",
+    "explorer.fileNesting.patterns": {
+        "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, pnpm-workspace.yaml"
+    },
+    "liveServer.settings.port": 5501,
+}

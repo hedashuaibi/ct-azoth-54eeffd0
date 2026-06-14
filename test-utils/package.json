@@ -1,0 +1,17 @@
+{
+    "name": "test-utils",
+    "private": true,
+    "version": "0.0.0",
+    "description": "shared test utils",
+    "author": "martypdx",
+    "license": "MIT",
+    "type": "module",
+    "files": [
+        "**/!(*test|*config).js"
+    ],
+    "exports": {
+        "./with-resolvers-polyfill": "./with-resolvers-polyfill.js",
+        "./elements": "./elements.test.js",
+        "./fixtures": "./fixtures.js"
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "name": "@azothjs/maya",
+    "version": "0.4.4",
+    "description": "Azoth runtime",
+    "author": "Marty Nelson",
+    "license": "MIT",
+    "keywords": [
+        "azoth",
+        "azoth-jsx",
+        "azothjsx",
+        "azoth jsx",
+        "javascript framework",
+        "javascript library",
+        "js library",
+        "js framework",
+        "ui library",
+        "ui framework"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/azothjs/azoth.git",
+        "directory": "packages/maya"
+    },
+    "type": "module",
+    "files": [
+        "**/!(*test|*config).js"
+    ],
+    "exports": {
+        "./blocks": "./blocks/blocks.js",
+        "./channels": "./channels/index.js",
+        "./compose": "./compose/compose.js",
+        "./renderer": "./renderer/renderer.js"
+    },
+    "devDependencies": {
+        "test-utils": "workspace:^"
+    }
+}
